@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from collections import defaultdict
 from dataclasses import dataclass
-from datetime import UTC, datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from statistics import median
 
@@ -25,7 +25,7 @@ def time(value: str) -> datetime:
     result = datetime.fromisoformat(value.replace("Z", "+00:00"))
     if result.tzinfo is None:
         raise ValueError("timestamp requires an explicit timezone offset")
-    return result.astimezone(UTC)
+    return result.astimezone(timezone.utc)
 
 
 @dataclass(frozen=True)

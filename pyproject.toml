@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "fault-window"
-version = "0.1.0"
+version = "0.1.1"
 description = "Chronological equipment anomaly and alert episode backtesting"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -20,3 +20,6 @@ fault-window = "fault_window.__main__:main"
 
 [tool.setuptools]
 packages = ["fault_window"]
+
+[tool.ruff]
+target-version = "py310"

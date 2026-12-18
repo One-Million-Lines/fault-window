@@ -3,11 +3,11 @@
 import csv
 import json
 import random
-from datetime import UTC, datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-START = datetime(2026, 1, 12, tzinfo=UTC)
+START = datetime(2026, 1, 12, tzinfo=timezone.utc)
 STEP = 60
 
 

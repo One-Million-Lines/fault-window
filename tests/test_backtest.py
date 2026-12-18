@@ -1,7 +1,7 @@
 import csv
 import tempfile
 import unittest
-from datetime import UTC, datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from fault_window.backtest import Config, backtest, episodes, ingest
@@ -29,7 +29,7 @@ class FaultTests(unittest.TestCase):
 
     def test_gap_does_not_accumulate_persistence(self):
         c = Config.load(read_json(ROOT / "examples/policy.json"))
-        start = datetime(2026, 1, 1, tzinfo=UTC)
+        start = datetime(2026, 1, 1, tzinfo=timezone.utc)
         rows = [
             {
                 "asset": "a",
