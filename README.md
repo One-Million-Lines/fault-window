@@ -12,6 +12,7 @@ A noisy anomaly model may raise several alarms during a shift. An operator needs
 
 ```bash
 python -m fault_window examples/telemetry.csv --incidents examples/incidents.csv --policy examples/policy.json --out output/demo
+python -m pip install -r requirements-test.txt
 python -m unittest discover -s tests -v
 ```
 
@@ -54,6 +55,24 @@ Use the score contributors as investigation evidence and correlate with engineer
 ## Integration
 
 Link reported maintenance incidents and alert timestamps to production history via [Part Trace Replay](https://github.com/One-Million-Lines/part-trace-replay). Validate the chosen thresholds on historical calibration data, freeze them before the final holdout, and agree an operator alert process with maintenance teams.
+
+## Compressor HMI snapshots
+
+| Healthy loaded state | Confirmed warning |
+| --- | --- |
+| ![Healthy loaded state](examples/synthetic_images/healthy-loaded.png) | ![Confirmed warning](examples/synthetic_images/confirmed-warning.png) |
+
+Five synthetic HMI images are rendered from exact timestamped CSV readings, including an intermittent spike, sustained warning, incident and idle state. The test verifies PNG digests, checks bar-fill pixels against the sensor values and compares each timestamp with computed raw and filtered alert episodes. The numerical telemetry remains the anomaly model input; the images are supporting evidence.
+
+All images are deterministic, procedurally generated test fixtures with explicit expected results. They do not represent photographs of customer equipment. The images, manifest and generation script are committed to the repository.
+
+```bash
+python -m pip install -r requirements-test.txt
+python -m fault_window examples/telemetry.csv --incidents examples/incidents.csv --policy examples/policy.json --out output/visual-evidence-backtest
+python -m unittest discover -s tests -v
+```
+
+The source generator can be run with `python -m examples.generate_synthetic_images` from the repository root. Existing committed fixtures can be tested without regenerating them. See the manifest under `examples/synthetic_images/` for sample-level context and expected results.
 
 ## License
 

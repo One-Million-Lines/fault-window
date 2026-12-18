@@ -1,0 +1,222 @@
+[
+  {
+    "file": "healthy-loaded.png",
+    "sha256": "662dcab5d3e4d529b77b323296df68766d36d3204f55d4b7b500e32817968815",
+    "asset": "COMP-01",
+    "timestamp": "2026-01-12T03:25:00+00:00",
+    "mode": "loaded",
+    "features": {
+      "pressure_bar": {
+        "value": 7.9897,
+        "bar_left": 50,
+        "bar_top": 315,
+        "width": 250,
+        "filled_pixels": 200,
+        "range": [
+          0,
+          10
+        ]
+      },
+      "temperature_c": {
+        "value": 62.4886,
+        "bar_left": 360,
+        "bar_top": 315,
+        "width": 250,
+        "filled_pixels": 156,
+        "range": [
+          0,
+          100
+        ]
+      },
+      "vibration_mm_s": {
+        "value": 1.0742,
+        "bar_left": 670,
+        "bar_top": 315,
+        "width": 250,
+        "filled_pixels": 67,
+        "range": [
+          0,
+          4
+        ]
+      }
+    },
+    "expected_raw_alert": false,
+    "expected_debounced_alert": false
+  },
+  {
+    "file": "isolated-spike.png",
+    "sha256": "c60ab4fc708a034c29e62de7f76c70792102648df3eb2dfe3c9e4db5c14b0cc5",
+    "asset": "COMP-01",
+    "timestamp": "2026-01-12T03:28:00+00:00",
+    "mode": "loaded",
+    "features": {
+      "pressure_bar": {
+        "value": 7.0114,
+        "bar_left": 50,
+        "bar_top": 315,
+        "width": 250,
+        "filled_pixels": 175,
+        "range": [
+          0,
+          10
+        ]
+      },
+      "temperature_c": {
+        "value": 70.0973,
+        "bar_left": 360,
+        "bar_top": 315,
+        "width": 250,
+        "filled_pixels": 175,
+        "range": [
+          0,
+          100
+        ]
+      },
+      "vibration_mm_s": {
+        "value": 1.9375,
+        "bar_left": 670,
+        "bar_top": 315,
+        "width": 250,
+        "filled_pixels": 121,
+        "range": [
+          0,
+          4
+        ]
+      }
+    },
+    "expected_raw_alert": true,
+    "expected_debounced_alert": false
+  },
+  {
+    "file": "confirmed-warning.png",
+    "sha256": "529aa9b258d008084aa4e4f7333645ab91afbeedc0be56a62bb2805851c09e65",
+    "asset": "COMP-01",
+    "timestamp": "2026-01-12T03:44:00+00:00",
+    "mode": "loaded",
+    "features": {
+      "pressure_bar": {
+        "value": 7.2148,
+        "bar_left": 50,
+        "bar_top": 315,
+        "width": 250,
+        "filled_pixels": 180,
+        "range": [
+          0,
+          10
+        ]
+      },
+      "temperature_c": {
+        "value": 67.6739,
+        "bar_left": 360,
+        "bar_top": 315,
+        "width": 250,
+        "filled_pixels": 169,
+        "range": [
+          0,
+          100
+        ]
+      },
+      "vibration_mm_s": {
+        "value": 1.8559,
+        "bar_left": 670,
+        "bar_top": 315,
+        "width": 250,
+        "filled_pixels": 116,
+        "range": [
+          0,
+          4
+        ]
+      }
+    },
+    "expected_raw_alert": true,
+    "expected_debounced_alert": true
+  },
+  {
+    "file": "reported-incident.png",
+    "sha256": "42ceb7ecd4e215dddd6f97e824e5195f8b2e64476dc802051bd599eda99930f4",
+    "asset": "COMP-01",
+    "timestamp": "2026-01-12T03:52:00+00:00",
+    "mode": "loaded",
+    "features": {
+      "pressure_bar": {
+        "value": 6.6988,
+        "bar_left": 50,
+        "bar_top": 315,
+        "width": 250,
+        "filled_pixels": 167,
+        "range": [
+          0,
+          10
+        ]
+      },
+      "temperature_c": {
+        "value": 71.0713,
+        "bar_left": 360,
+        "bar_top": 315,
+        "width": 250,
+        "filled_pixels": 178,
+        "range": [
+          0,
+          100
+        ]
+      },
+      "vibration_mm_s": {
+        "value": 2.2036,
+        "bar_left": 670,
+        "bar_top": 315,
+        "width": 250,
+        "filled_pixels": 138,
+        "range": [
+          0,
+          4
+        ]
+      }
+    },
+    "expected_raw_alert": true,
+    "expected_debounced_alert": true
+  },
+  {
+    "file": "healthy-idle.png",
+    "sha256": "05e76cd9b26e31f0916c73b37a8ac42c4802cd0b51b09c3ee20d3a1245c9499d",
+    "asset": "COMP-01",
+    "timestamp": "2026-01-12T04:24:00+00:00",
+    "mode": "idle",
+    "features": {
+      "pressure_bar": {
+        "value": 5.5646,
+        "bar_left": 50,
+        "bar_top": 315,
+        "width": 250,
+        "filled_pixels": 139,
+        "range": [
+          0,
+          10
+        ]
+      },
+      "temperature_c": {
+        "value": 45.1163,
+        "bar_left": 360,
+        "bar_top": 315,
+        "width": 250,
+        "filled_pixels": 113,
+        "range": [
+          0,
+          100
+        ]
+      },
+      "vibration_mm_s": {
+        "value": 0.4307,
+        "bar_left": 670,
+        "bar_top": 315,
+        "width": 250,
+        "filled_pixels": 27,
+        "range": [
+          0,
+          4
+        ]
+      }
+    },
+    "expected_raw_alert": false,
+    "expected_debounced_alert": false
+  }
+]
