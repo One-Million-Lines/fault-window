@@ -1,0 +1,14 @@
+{
+  "version": "compressor-v1",
+  "scale_floors": {
+    "pressure_bar": 0.15,
+    "temperature_c": 1.0,
+    "vibration_mm_s": 0.08
+  },
+  "min_train": 30,
+  "threshold": 3.5,
+  "consecutive": 3,
+  "clear_after": 2,
+  "max_gap_seconds": 90,
+  "warning_seconds": 600
+}

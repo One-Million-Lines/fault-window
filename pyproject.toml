@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fault-window"
+version = "0.1.0"
+description = "Chronological equipment anomaly and alert episode backtesting"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "AI.DATA.VISION"}]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/One-Million-Lines/fault-window"
+
+[project.scripts]
+fault-window = "fault_window.__main__:main"
+
+[tool.setuptools]
+packages = ["fault_window"]
